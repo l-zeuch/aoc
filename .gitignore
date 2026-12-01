@@ -3,3 +3,7 @@
 # Python cache files, literally everywhere.
 __pycache__/
 **/*/__pycache__/
+
+# Rust stuff
+target/
+[Cc]argo*
