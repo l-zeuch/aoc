@@ -8,9 +8,9 @@ fn main() {
 
     let parsed = parse_and_sort(lines);
 
-    let sol1 = solve_part1(parsed.clone());
+    let sol1 = solve_part1(&parsed);
     println!("{sol1}");
-    let sol2 = solve_part2(parsed);
+    let sol2 = solve_part2(&parsed);
     println!("{sol2}");
 }
 
@@ -27,11 +27,11 @@ fn parse_and_sort(input: Lines) -> Vec<(i32, i32)> {
     entries
 }
 
-fn solve_part1(entries: Vec<(i32, i32)>) -> i32 {
+fn solve_part1(entries: &Vec<(i32, i32)>) -> i32 {
     entries.into_iter().take(3).map(|(key, _)| key).product()
 }
 
-fn solve_part2(entries: Vec<(i32, i32)>) -> i32 {
+fn solve_part2(entries: &Vec<(i32, i32)>) -> i32 {
     entries
         .into_iter()
         .rev()
