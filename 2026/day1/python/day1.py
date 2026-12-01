@@ -1,4 +1,7 @@
 from math import prod
+from pathlib import Path
+
+INPUT_FILE = Path(__file__).resolve().parent / "../input.txt"
 
 
 def _parse_and_sort(lines: list[str]) -> list[tuple[int, int]]:
@@ -18,7 +21,7 @@ def solve_part2(entries: list[tuple[int, int]]) -> int:
 
 
 def main():
-    with open("../input.txt", "rt") as fin:
+    with INPUT_FILE.open() as fin:
         lines = [line.strip() for line in fin]
 
     parsed = _parse_and_sort(lines)
