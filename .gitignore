@@ -6,4 +6,4 @@ __pycache__/
 
 # Rust stuff
 target/
-[Cc]argo*
+[Cc]argo.lock

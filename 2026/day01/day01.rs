@@ -4,7 +4,7 @@ use std::fs;
 use std::str::Lines;
 
 fn main() {
-    let input_path = concat!(env!("CARGO_MANIFEST_DIR"), "/../input.txt");
+    let input_path = concat!(env!("CARGO_MANIFEST_DIR"), "/input.txt");
     let input = &fs::read_to_string(input_path).expect("input file should be present");
     let lines = input.lines();
 

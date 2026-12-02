@@ -1,7 +1,7 @@
 from math import prod
 from pathlib import Path
 
-INPUT_FILE = Path(__file__).resolve().parent / "../input.txt"
+INPUT_FILE = Path(__file__).resolve().parent / "input.txt"
 
 
 def _parse_and_sort(lines: list[str]) -> list[tuple[int, int]]:
