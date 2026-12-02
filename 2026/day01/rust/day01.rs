@@ -1,3 +1,4 @@
+use std::cmp;
 use std::collections::HashMap;
 use std::fs;
 use std::str::Lines;
@@ -23,16 +24,16 @@ fn parse_and_sort(input: Lines) -> Vec<(i32, i32)> {
     }
 
     let mut entries: Vec<_> = records.into_iter().collect();
-    entries.sort_by(|a, b| b.1.cmp(&a.1));
+    entries.sort_by_key(|entry| cmp::Reverse(entry.1));
 
     entries
 }
 
-fn solve_part1(entries: &Vec<(i32, i32)>) -> i32 {
+fn solve_part1(entries: &[(i32, i32)]) -> i32 {
     entries.into_iter().take(3).map(|(key, _)| key).product()
 }
 
-fn solve_part2(entries: &Vec<(i32, i32)>) -> i32 {
+fn solve_part2(entries: &[(i32, i32)]) -> i32 {
     entries
         .into_iter()
         .rev()
